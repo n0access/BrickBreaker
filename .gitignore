@@ -1,0 +1,9 @@
+# Build outputs
+src/*.o
+*.o
+bin/
+*.exe
+*.dll
+
+# Runtime user config
+config.ini
